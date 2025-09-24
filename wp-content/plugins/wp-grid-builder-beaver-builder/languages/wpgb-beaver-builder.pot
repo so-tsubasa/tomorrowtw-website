@@ -1,0 +1,110 @@
+# Copyright (C) 2025 Loïc Blascos
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Grid Builder - Beaver Builder 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-grid-builder-beaver-builder\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-03-11T15:41:07+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.5.0\n"
+"X-Domain: wpgb-beaver-builder\n"
+
+#. Plugin Name of the plugin
+msgid "WP Grid Builder - Beaver Builder"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "https://www.wpgridbuilder.com"
+msgstr ""
+
+#. Description of the plugin
+msgid "Integrate WP Grid Builder with Beaver Builder plugin."
+msgstr ""
+
+#. Author of the plugin
+msgid "Loïc Blascos"
+msgstr ""
+
+#: includes/class-editor.php:168
+msgid "Please wait, loading content..."
+msgstr ""
+
+#: includes/class-editor.php:169
+msgid "No content found in facet."
+msgstr ""
+
+#: includes/class-extend.php:59
+msgid "Fading Animation"
+msgstr ""
+
+#: includes/class-extend.php:63
+#: modules/settings/grid.php:46
+msgid "No"
+msgstr ""
+
+#: includes/class-extend.php:64
+#: modules/settings/grid.php:47
+msgid "Yes"
+msgstr ""
+
+#: modules/settings/facet.php:26
+msgid "Select a facet"
+msgstr ""
+
+#: modules/settings/facet.php:28
+#: modules/settings/facet.php:40
+#: modules/settings/facet.php:56
+#: modules/settings/grid.php:28
+msgid "None"
+msgstr ""
+
+#: modules/settings/facet.php:38
+msgid "Select a grid or module to filter"
+msgstr ""
+
+#: modules/settings/facet.php:54
+msgid "Select a style"
+msgstr ""
+
+#: modules/settings/grid.php:26
+msgid "Select a grid"
+msgstr ""
+
+#: modules/settings/grid.php:42
+msgid "Archive Template"
+msgstr ""
+
+#: modules/wpgb_facet.php:35
+msgid "Facet"
+msgstr ""
+
+#: modules/wpgb_facet.php:36
+msgid "WP Grid Builder facet"
+msgstr ""
+
+#: modules/wpgb_facet.php:108
+#: modules/wpgb_grid.php:155
+msgid "Settings"
+msgstr ""
+
+#: modules/wpgb_grid.php:35
+msgid "Grid"
+msgstr ""
+
+#: modules/wpgb_grid.php:36
+msgid "WP Grid Builder grid"
+msgstr ""
+
+#: wp-grid-builder-beaver-builder.php:61
+msgid "<strong>Gridbuilder ᵂᴾ - Beaver Builder</strong> add-on requires at least <code>Gridbuilder ᵂᴾ v1.6.5</code>. Please update Gridbuilder ᵂᴾ to use Beaver Builder add-on."
+msgstr ""
+
+#: wp-grid-builder-beaver-builder.php:74
+msgid "<strong>Gridbuilder ᵂᴾ - Beaver Builder</strong> add-on requires at least <code>Beaver Builder v2.5.0</code>. Please update and activate Beaver Builder."
+msgstr ""

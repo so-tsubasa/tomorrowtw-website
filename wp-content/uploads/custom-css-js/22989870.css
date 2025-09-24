@@ -1,0 +1,23 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Add your CSS code here.
+
+For example:
+.example {
+    color: red;
+}
+
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+
+End of comment */ 
+
+
+.wpgb-hierarchical-list ul {
+  display: block !important;
+}
+
+.wpgb-hierarchy[aria-pressed="false"]::after {
+  transform: rotate(90deg); /* トグルアイコンを開いたように見せる（任意） */
+}
+</style>
+<!-- end Simple Custom CSS and JS -->

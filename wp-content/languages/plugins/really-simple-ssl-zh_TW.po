@@ -1,0 +1,208 @@
+# Translation of Plugins - Really Simple SSL &#8211; Simple and Lightweight Security - Stable (latest release) in Chinese (Taiwan)
+# This file is distributed under the same license as the Plugins - Really Simple SSL &#8211; Simple and Lightweight Security - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-03-29 18:01:02+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: zh_TW\n"
+"Project-Id-Version: Plugins - Really Simple SSL &#8211; Simple and Lightweight Security - Stable (latest release)\n"
+
+#: class-admin.php:2275
+msgid "Or set your wp-config.php to writable and reload this page."
+msgstr "或將這個網站的 wp-config.php 檔案設定為可寫入，並重新載入這個頁面。"
+
+#. Author of the plugin
+#: rlrsssl-really-simple-ssl.php
+msgid "Really Simple Plugins"
+msgstr "Really Simple Plugins"
+
+#. translators: %1$ and %2$ are replaced with opening and closing a tag
+#. containing hyperlink
+#: class-admin.php:1681
+msgid "Hi, Really Simple SSL has kept your site secure for some time now, awesome! If you have a moment, please consider leaving a review on WordPress.org to spread the word. We greatly appreciate it! If you have any questions or feedback, leave us a %1$smessage%2$s."
+msgstr "你好，Really Simple SSL 已協助維護這個網站的安全性一段時間，效果應該很不錯。如有閒暇，請至 WordPress.org 撰寫評論讓我們知道，我們對任何建議都十分感激。如有任何問題或意見反應，請%1$s與我們聯絡%2$s。"
+
+#: onboarding/class-onboarding.php:170
+msgid "Check out Really Simple SSL Pro"
+msgstr "進一步了解 Really Simple SSL Pro"
+
+#: class-admin.php:1722
+msgid "Don't show again"
+msgstr "不再顯示這項訊息"
+
+#. translators: %s is replaced with the error description.
+#: class-admin.php:2157
+msgid "The mixed content fixer could not be detected due to a cURL error: %s. cURL errors are often caused by an outdated version of PHP or cURL and don't affect the front-end of your site. Contact your hosting provider for a fix."
+msgstr "偵測不到混合內容修正程式。原因: cURL 錯誤 %s。cURL 錯誤通常由舊版 PHP 或 cURL 造成，但不會對網站前端產生影響。請聯絡網站主機服務提供商進行修正。"
+
+#: onboarding/class-onboarding.php:186
+#: settings/build/43.9b4f5449623ef5cfc663.js:1
+#: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:116
+msgid "Enable"
+msgstr "啟用"
+
+#: class-site-health.php:169
+msgid "301 SSL redirect enabled"
+msgstr "301 SSL 重新導向已啟用"
+
+#: class-site-health.php:177
+msgid "You have set a 301 redirect to SSL. This is important for SEO purposes"
+msgstr "這個網站已設定 301 重新導向至 SSL。這對 SEO 來說非常重要。"
+
+#: class-site-health.php:222
+msgid "301 .htaccess redirect is not enabled."
+msgstr "301 .htaccess 重新導向未啟用"
+
+#: class-admin.php:2014
+msgid "The 'force-deactivate.php' file has to be renamed to .txt. Otherwise your ssl can be deactivated by anyone on the internet."
+msgstr "force-deactivate.php 檔案已預先更名為 force-deactivate.txt，否則網際網路上任何一個人都能停用這個網站的 SSL。"
+
+#: class-admin.php:1696
+msgid "Leave a review"
+msgstr "撰寫評論"
+
+#: class-admin.php:1709
+msgid "Maybe later"
+msgstr "稍後再說"
+
+#. translators: %1$ and %2$ are replaced with opening and closing a tag
+#. containing hyperlink
+#: class-admin.php:1688
+msgid "Hi, Really Simple SSL has kept your site secure for a month now, awesome! If you have a moment, please consider leaving a review on WordPress.org to spread the word. We greatly appreciate it! If you have any questions or feedback, leave us a %1$smessage%2$s."
+msgstr "你好，Really Simple SSL 已協助維護這個網站的安全性月餘，效果應該很不錯。如有閒暇，請至 WordPress.org 撰寫評論讓我們知道，我們對任何建議都十分感激。如有任何問題或意見反應，請%1$s與我們聯絡%2$s。"
+
+#: class-multisite.php:163
+msgid "Activate SSL per site or install a wildcard certificate to fix this."
+msgstr "為個別網站啟用 SSL 或安裝萬用字元憑證以修正這個問題。"
+
+#: class-multisite.php:161
+msgid "You run a Multisite installation with subdomains, but your site doesn't have a wildcard certificate."
+msgstr "將多站網路以子網域方式完成安裝，但整個多站網路卻沒有萬用字元憑證。"
+
+#: class-multisite.php:162
+msgid "This leads to issues when activating SSL networkwide since subdomains will be forced over SSL as well while they don't have a valid certificate."
+msgstr "這會導致在多站網路為所有網站啟用 SSL 時發生問題，這是因為所有子網域網站全都強制使用 SSL，但卻沒有有效的憑證。"
+
+#: upgrade/upgrade-to-pro.php:370 modal/build/433.c979d76891c58ebf0fd9.js:1
+#: modal/src/components/Modal/RssslModal.js:46
+#: settings/build/299.830a381704295dfcff53.js:1
+#: settings/build/814.b3d8b8e2b9f9be83a1fa.js:1
+#: settings/src/Settings/GeoBlockList/TrustIpAddressModal.js:141
+#: settings/src/Settings/LimitLoginAttempts/AddIpAddressModal.js:120
+#: settings/src/Settings/LimitLoginAttempts/AddUserModal.js:90
+msgid "Cancel"
+msgstr "取消"
+
+#. translators: %s is replaced with the hyperlink
+#: class-admin.php:162
+msgid "Really Simple SSL and Really Simple SSL add-ons do not process any personal identifiable information, so the GDPR does not apply to these plugins or usage of these plugins on your website. You can find our privacy policy <a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>."
+msgstr "Really Simple SSL 及其附加元件不會處理任何個人可識別資訊，因此 GDPR 並不適用於目前網站上的這些外掛。如需更多資訊，請參閱我們的<a href=\"%s\" target=\"_blank\">隱私權政策</a>。"
+
+#: class-admin.php:560 settings/build/43.9b4f5449623ef5cfc663.js:1
+#: settings/build/299.830a381704295dfcff53.js:1
+#: settings/build/778.ebfa62a64f4679b9db87.js:1
+#: settings/src/Dashboard/TaskElement.js:51 settings/src/Settings/Help.js:24
+msgid "More info"
+msgstr "進一步了解"
+
+#. Author URI of the plugin
+#: rlrsssl-really-simple-ssl.php
+msgid "https://really-simple-plugins.com"
+msgstr "https://really-simple-plugins.com"
+
+#: mailer/class-mail.php:33 mailer/class-mail.php:37
+#: settings/build/43.9b4f5449623ef5cfc663.js:1
+#: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:192
+msgid "Learn more"
+msgstr "進一步瞭解"
+
+#: onboarding/class-onboarding.php:170
+msgid "You can also let the automatic scan of the pro version handle this for you, and get premium support, increased security with HSTS and more!"
+msgstr "透過 Pro 版外掛便可進行自動掃描並處理這些問題，並且還包含付費技術支援，以及透過 HSTS 增加網站安全性等功能。"
+
+#: class-site-health.php:230
+msgid "Enable 301 .htaccess redirect"
+msgstr "啟用 301 .htaccess 重新導向"
+
+#: class-admin.php:2174
+msgid "No 301 redirect is set. Enable the WordPress 301 redirect in the settings to get a 301 permanent redirect."
+msgstr "尚未設定 301 重新導向。請在 [設定] 分頁中啟用 WordPress 301 重新導向，便能完成 301 永久重新導向設定。"
+
+#: class-multisite.php:147
+msgid "View settings page"
+msgstr "檢視設定頁面"
+
+#: settings/config/fields/general.php:211 settings/config/menu.php:51
+msgid "Premium Support"
+msgstr "付費技術支援"
+
+#: class-admin.php:2043
+msgid "SSL is enabled on your site."
+msgstr "這個網站已啟用 SSL。"
+
+#: lets-encrypt/functions.php:369 lets-encrypt/functions.php:370
+#: settings/build/778.ebfa62a64f4679b9db87.js:1
+#: settings/src/Settings/SettingsGroup.js:108
+msgid "Instructions"
+msgstr "操作說明"
+
+#: lets-encrypt/class-letsencrypt-handler.php:30
+#: onboarding/class-onboarding.php:9 security/hardening.php:9
+msgid "%s is a singleton class and you cannot create a second instance."
+msgstr "%s 是一個單一類別，因此無法建立次級執行個體。"
+
+#: class-admin.php:1977
+msgid "Your wp-config.php has to be edited, but is not writable."
+msgstr "網站的 wp-config.php 必須進行編輯，但目前這個檔案無法寫入。"
+
+#. Plugin Name of the plugin
+#: rlrsssl-really-simple-ssl.php
+msgid "Really Simple SSL"
+msgstr "Really Simple SSL"
+
+#: settings/config/fields/general.php:221
+msgid "Stop editing the .htaccess file"
+msgstr "禁止編輯 .htaccess 檔案"
+
+#: class-admin.php:2096
+msgid "An SSL certificate was detected on your site."
+msgstr "在這個網站上已偵測到 SSL 憑證。"
+
+#: settings/config/menu.php:208
+msgid "Configuration"
+msgstr "組態"
+
+#: class-admin.php:116 class-admin.php:118 class-admin.php:1851
+#: class-multisite.php:87 class-multisite.php:220 settings/config/menu.php:17
+#: settings/config/menu.php:370 settings/build/43.9b4f5449623ef5cfc663.js:1
+#: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:237
+#: settings/src/Dashboard/Vulnerabilities/VulnerabilitiesFooter.js:24
+msgid "Settings"
+msgstr "設定"
+
+#: settings/config/fields/encryption.php:46
+#: modal/build/index.f0747a4e3a76f14cbb01.js:1
+msgid "Mixed content fixer"
+msgstr "混合內容修正程式"
+
+#: class-admin.php:2015 settings/build/299.830a381704295dfcff53.js:1
+#: settings/build/814.b3d8b8e2b9f9be83a1fa.js:1
+#: settings/src/Onboarding/Items/ListItem.js:46
+msgid "Check again"
+msgstr "再次檢查"
+
+#: class-multisite.php:132
+msgid "Because the $_SERVER[\"HTTPS\"] variable is not set, your website may experience redirect loops."
+msgstr "由於變數 $_SERVER[\"HTTPS\"] 尚未進行設定，這個網站可能會產生重新導向迴圈。"
+
+#: class-multisite.php:131
+msgid "You run a Multisite installation with subfolders, which prevents this plugin from fixing your missing server variable in the wp-config.php."
+msgstr "目前的多站網路安裝於子資料夾中，會造成外掛無法修正 wp-config.php 中遺失的伺服器變數。"
+
+#: class-multisite.php:133
+msgid "Activate networkwide to fix this."
+msgstr "為多站網路內的所有網站啟用以修正這個問題。"

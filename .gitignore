@@ -1,0 +1,32 @@
+# WordPress core files that shouldn't be committed
+wp-config.php
+error_log
+
+# WP plugin backup folder (e.g. WPvivid)
+wp-content/wpvividbackups/
+
+# OS/IDE/Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node or Composer dependencies (if added later)
+node_modules/
+vendor/
+
+# Log files
+*.log
+
+# Compressed archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Uploads (optional: if you're not managing media via Git)
+# wp-content/uploads/
+
+# Backup files (just in case)
+*.bak
+*.backup

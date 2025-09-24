@@ -1,0 +1,217 @@
+# Translation of Plugins - Insert Pages - Stable (latest release) in Chinese (Taiwan)
+# This file is distributed under the same license as the Plugins - Insert Pages - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-10-31 01:41:42+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: zh_TW\n"
+"Project-Id-Version: Plugins - Insert Pages - Stable (latest release)\n"
+
+#: widget.php:150
+msgid "post-thumbnail"
+msgstr "內容縮圖"
+
+#: widget.php:136
+msgid "Excerpt"
+msgstr "內容摘要"
+
+#: widget.php:127
+msgid "Page/Post ID or Slug"
+msgstr "頁面/文章 ID 或代稱"
+
+#: widget.php:32
+msgid "Insert a page into a widget area."
+msgstr "將頁面插入小工具區域。"
+
+#: options.php:123
+msgid "You may override some default settings here."
+msgstr "網站管理員可以在這裡變更預設設定。"
+
+#: options.php:68
+msgid "TinyMCE capabilities"
+msgstr "TinyMCE 權限"
+
+#: options.php:61
+msgid "Gutenberg block"
+msgstr "Gutenberg 區塊"
+
+#: options.php:54
+msgid "TinyMCE filter"
+msgstr "TinyMCE 篩選器"
+
+#: options.php:47
+msgid "Insert method"
+msgstr "插入方法"
+
+#: options.php:40
+msgid "Wrapper for inserts"
+msgstr "用於插入的標籤"
+
+#: options.php:33
+msgid "Shortcode format"
+msgstr "短代碼格式"
+
+#. translators: %s: Post custom field name.
+#: insert-pages.php:1797
+msgctxt "Post custom field name"
+msgid "%s:"
+msgstr "%s:"
+
+#: insert-pages.php:1470
+msgid "Cancel"
+msgstr "取消"
+
+#: insert-pages.php:1463 widget.php:180 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:244
+msgid "Anonymous users can see this inserted even if its status is private"
+msgstr "即使頁面發佈狀態為私密，網站匿名訪客也能檢視這個頁面"
+
+#: insert-pages.php:1457 widget.php:175
+msgid "Querystring"
+msgstr "查詢字串"
+
+#: insert-pages.php:1452 widget.php:172 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:229
+msgid "Inline?"
+msgstr "內嵌"
+
+#: insert-pages.php:1448 widget.php:167
+msgid "ID"
+msgstr "ID"
+
+#: insert-pages.php:1444 widget.php:163
+msgid "Extra Classes"
+msgstr "額外的 CSS 類別"
+
+#: insert-pages.php:1424 widget.php:131 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:142
+msgid "Display"
+msgstr "顯示方式"
+
+#: insert-pages.php:1417
+msgid "Slug or ID"
+msgstr "代稱或 ID"
+
+#: insert-pages.php:1413
+msgid "Options"
+msgstr "設定"
+
+#: insert-pages.php:1405
+msgid "Search or use up and down arrow keys to select an item."
+msgstr "搜尋或使用向上/向下鍵以選取項目。"
+
+#: insert-pages.php:1404
+msgid "No search term specified. Showing recent items."
+msgstr "尚未指定搜尋詞彙。以下顯示最近發佈的項目。"
+
+#: insert-pages.php:1391
+msgid "Search"
+msgstr "搜尋"
+
+#: insert-pages.php:1386 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:345 lib/gutenberg-block/src/button.js:59
+msgid "Close"
+msgstr "關閉"
+
+#: insert-pages.php:1385 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/src/block.js:121
+msgid "Insert page"
+msgstr "插入頁面"
+
+#: insert-pages.php:1355 widget.php:144
+msgid "Default Template"
+msgstr "預設範本"
+
+#: insert-pages.php:1351 widget.php:141
+msgid "Use a custom template"
+msgstr "使用自訂範本"
+
+#: insert-pages.php:1350 widget.php:140 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:174
+msgid "All (includes custom fields)"
+msgstr "全部 (包含自訂欄位)"
+
+#: insert-pages.php:1349 widget.php:139 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:170
+msgid "Post Thumbnail"
+msgstr "內容縮圖"
+
+#: insert-pages.php:1348 widget.php:138 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:166
+msgid "Content"
+msgstr "內容"
+
+#: insert-pages.php:1347 widget.php:137 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:162
+msgid "Excerpt only (no title)"
+msgstr "僅內容摘要 (無標題)"
+
+#: insert-pages.php:1346 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:158
+msgid "Excerpt with title"
+msgstr "包含標題的內容摘要"
+
+#: insert-pages.php:1345 widget.php:135 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:154
+msgid "Link"
+msgstr "連結"
+
+#: insert-pages.php:1344 widget.php:134 lib/gutenberg-block/src/block.js:150
+msgid "Title and content"
+msgstr "標題及內容"
+
+#: insert-pages.php:1343 widget.php:133 lib/gutenberg-block/build/index.js:1
+#: lib/gutenberg-block/dist/block.js:338 lib/gutenberg-block/src/block.js:146
+msgid "Title"
+msgstr "標題"
+
+#: insert-pages.php:1034 insert-pages.php:1081 insert-pages.php:1105
+msgid "Pages:"
+msgstr "頁次:"
+
+#: insert-pages.php:290
+msgid "Private"
+msgstr "私密"
+
+#: insert-pages.php:287
+msgid "No matches found."
+msgstr "找不到符合條件的項目。"
+
+#: insert-pages.php:286
+msgid "(no title)"
+msgstr "(無標題)"
+
+#: insert-pages.php:285 insert-pages.php:1473 widget.php:32
+#: lib/gutenberg-block/build/index.js:1 lib/gutenberg-block/dist/block.js:338
+#: lib/gutenberg-block/dist/block.js:345 lib/gutenberg-block/src/block.js:37
+#: lib/gutenberg-block/src/block.js:132 lib/gutenberg-block/src/button.js:38
+msgid "Insert Page"
+msgstr "插入頁面"
+
+#: insert-pages.php:284
+msgid "Update"
+msgstr "更新"
+
+#. Author of the plugin
+#: insert-pages.php
+msgid "Paul Ryan"
+msgstr "Paul Ryan"
+
+#. Description of the plugin
+#: insert-pages.php
+msgid "Insert Pages lets you embed any WordPress content (e.g., pages, posts, custom post types) into other WordPress content using the Shortcode API."
+msgstr "Insert Pages 讓使用者可以使用 Shortcode API 將 WordPress 網站的內容 (例如頁面、文章、自訂內容類型等) 插入其他 WordPress 內容中。"
+
+#. Plugin URI of the plugin
+#: insert-pages.php
+msgid "https://github.com/uhm-coe/insert-pages"
+msgstr "https://github.com/uhm-coe/insert-pages"
+
+#. Plugin Name of the plugin
+#: insert-pages.php options.php:27
+msgid "Insert Pages"
+msgstr "Insert Pages"

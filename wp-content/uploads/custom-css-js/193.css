@@ -1,0 +1,227 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Add your CSS code here.
+
+For example:
+.example {
+    color: red;
+}
+
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+
+End of comment */ 
+
+h1.entry-title.main_title {
+  display: none;
+}
+
+/* pc */
+@media screen and (min-width: 769px) {
+
+.tf-gallery-cols .et_pb_gallery_item {
+  width: 20% !important;
+}
+	
+#line-member-sp {
+		display: none;
+	}
+
+/*.wp-block-column.is-layout-flow.wp-block-column-is-layout-flow {
+    margin-right: 20px;
+  }	 */	
+	
+	
+/* フローティングボタン1 */
+
+.float-button__wrap {
+    width: 80px;
+    height: 80px;
+    position: fixed;
+    top: 130px;
+    right: 0px;
+    z-index: 10;
+}
+.float-button__wrap a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    background-color: #ff6847;
+    color: #fff;
+	font-size: 22px;
+	font-weight: bold;
+	line-height: 1.1;
+ }
+	.float-button__wrap2 {
+    width: 80px;
+    height: 80px;
+    position: fixed;
+    top: 220px;
+    right: 0px;
+    z-index: 10;
+}
+	.float-button__wrap2 a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+ }
+.float-button__sp {
+  display: none;
+}
+	
+}
+
+/* tablet  */	
+@media only screen and (min-width: 641px) and (max-width: 960px) {
+  .tf-gallery-cols .et_pb_gallery_item {
+    width: 33% !important;
+  }
+	
+#line-member-sp {
+		display: none;
+	}
+	
+.et_pb_column_30 .et_pb_column_31{
+		display: none;
+	}
+	
+.float-button__wrap {
+    width: 80px;
+    height: 80px;
+    position: fixed;
+    top: 100px;
+    right: 0px;
+    z-index: 10;
+}
+.float-button__wrap a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    background-color: #ff6847;
+    color: #fff;
+	font-size: 22px;
+	font-weight: bold;
+	line-height: 1.1;
+ }
+		.float-button__wrap2 {
+    width: 80px;
+    height: 80px;
+    position: fixed;
+    top: 190px;
+    right: 0px;
+    z-index: 10;
+}
+	.float-button__wrap2 a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+ }
+	
+.float-button__sp {
+  display: none;
+}
+	
+}
+
+/* スマホ用（共通） */
+@media only screen and (max-width: 479px) {
+  .tf-gallery-cols .et_pb_gallery_item {
+    width: 50% !important;
+  }
+
+  .tf-gallery-colsb {
+    width: 70% !important;
+  }
+
+  .spacer-custom {
+    height: 50px !important;
+  }
+	
+#line-member {
+		display: none;
+	}
+	
+
+  /* スマホ専用ボタン表示＆下部固定 */
+  .float-button__sp {
+    display: flex !important;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: #ff6847;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+
+  .float-button__sp a {
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+   }
+
+  .line-icon-sp {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+  }
+	
+  .float-button__wrap,
+  .float-button__wrap2 {
+    display: none !important;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+	
+#line-member {
+		display: none;
+	}
+.et_pb_column_30 .et_pb_column_31{
+		display: none;
+	}
+
+  /* ULをflex縦並び + 中央揃えに */
+  .horizontal-to-vertical.flex-fix ul.dsm_icon_list_items {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding-left: 0 !important;
+    margin: 0 auto !important;
+  }
+
+  /* 各ボタン（li）に間隔をつける */
+  .horizontal-to-vertical.flex-fix ul.dsm_icon_list_items li {
+    margin-bottom: 16px !important;
+    width: auto !important;
+  }
+
+  /* 最後のボタンだけ下マージンなし */
+  .horizontal-to-vertical.flex-fix ul.dsm_icon_list_items li:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* 必要に応じてアイコンのサイズや文字位置も調整可 */
+  .horizontal-to-vertical.flex-fix ul.dsm_icon_list_items li .dsm-icon-list-icon {
+    font-size: 1.4em !important;
+    margin-right: 8px !important;
+  }
+
+}</style>
+<!-- end Simple Custom CSS and JS -->

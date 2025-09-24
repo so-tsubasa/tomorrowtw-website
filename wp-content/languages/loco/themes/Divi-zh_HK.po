@@ -1,0 +1,2466 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Divi\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-07 19:20+0000\n"
+"PO-Revision-Date: 2025-08-07 19:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: 香港中文\n"
+"Language: zh_HK\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.2; php-8.1.33\n"
+"X-Domain: Divi"
+
+#: includes/functions/choices.php:89 includes/functions/choices.php:90
+#: includes/functions/choices.php:91 includes/functions/choices.php:93
+#: includes/functions/choices.php:94 includes/functions/choices.php:95
+#: includes/functions/choices.php:96 includes/functions/choices.php:97
+#: includes/functions/choices.php:98 includes/functions/choices.php:99
+#: includes/functions/choices.php:100 includes/functions/choices.php:101
+#: includes/functions/choices.php:102 includes/functions/choices.php:103
+#: includes/functions/choices.php:104 includes/functions/choices.php:105
+#: includes/functions/choices.php:106 includes/functions/choices.php:107
+#: includes/functions/choices.php:108
+#, php-format
+msgid "%1$s Columns"
+msgstr ""
+
+#: onboarding/i18n/result.php:40
+#, php-format
+msgid "%1$s Images Used From Unsplash"
+msgstr ""
+
+#: includes/navigation.php:2
+msgid "&laquo; Older Entries"
+msgstr ""
+
+#: comments.php:18
+msgid "0 Comments"
+msgstr ""
+
+#: includes/functions/choices.php:92
+msgid "1 Column"
+msgstr ""
+
+#: comments.php:18
+msgid "1 Comment"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:98
+msgid "3D Render"
+msgstr ""
+
+#: comments.php:23 comments.php:36
+msgid "<span class=\"meta-nav\">&larr;</span> Older Comments"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:59
+msgid "About"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:212
+#, php-format
+msgid "About %s seconds remaining"
+msgstr ""
+
+#: includes/widgets/widget-about.php:12 includes/widgets/widget-about.php:41
+msgid "About Me"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:106
+msgid "Abstract Art"
+msgstr ""
+
+#: onboarding/i18n/result.php:45
+msgid "Activate WooCommerce Plugin"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:92
+msgid "Activating WooCommerce"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:148
+msgid "Add A Custom Page"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:54
+msgid "Add Element"
+msgstr ""
+
+#: onboarding/i18n/result.php:15
+msgid "Add New Page"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:4
+msgid "Added Context"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:240
+msgid "Adjust Divi AI Default Styles"
+msgstr ""
+
+#: includes/widgets/widget-adsense.php:12
+#: includes/widgets/widget-adsense.php:41
+msgid "Adsense"
+msgstr ""
+
+#: includes/widgets/widget-adsense.php:49
+msgid "Adsense Code"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:5
+msgid "Advanced Settings"
+msgstr ""
+
+#: includes/widgets/widget-ads.php:12 includes/widgets/widget-ads.php:136
+msgid "Advertisement"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:244
+msgid "AI Default"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:200
+msgid "AI Unlimited"
+msgstr ""
+
+#: includes/widgets/widget-ads.php:194 includes/widgets/widget-ads.php:202
+#: includes/widgets/widget-ads.php:210 includes/widgets/widget-ads.php:218
+#: includes/widgets/widget-ads.php:226 includes/widgets/widget-ads.php:234
+#: includes/widgets/widget-ads.php:242 includes/widgets/widget-ads.php:250
+msgid "Alt"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:122
+msgid "Anime"
+msgstr ""
+
+#: ai-app/i18n/authorization.php:6
+msgid "API Key"
+msgstr ""
+
+#: onboarding/i18n/result.php:28
+msgid "Are you sure want to remove this page?"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:29
+msgid "Aspect Ratio"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:58
+msgid "At Least"
+msgstr ""
+
+#: ai-app/i18n/authorization.php:10
+msgid "Authentication"
+msgstr ""
+
+#: ai-app/i18n/authorization.php:7
+msgid "Authentication Required"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:21 ai-app/i18n/ai-image-editor.php:23
+msgid "Background Fill Description"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:56
+msgid "Background image URL or base64 string is required."
+msgstr ""
+
+#: includes/widgets/widget-ads.php:188 includes/widgets/widget-ads.php:190
+#: includes/widgets/widget-ads.php:192 includes/widgets/widget-ads.php:194
+#: includes/widgets/widget-ads.php:196 includes/widgets/widget-ads.php:198
+#: includes/widgets/widget-ads.php:200 includes/widgets/widget-ads.php:202
+#: includes/widgets/widget-ads.php:204 includes/widgets/widget-ads.php:206
+#: includes/widgets/widget-ads.php:208 includes/widgets/widget-ads.php:210
+#: includes/widgets/widget-ads.php:212 includes/widgets/widget-ads.php:214
+#: includes/widgets/widget-ads.php:216 includes/widgets/widget-ads.php:218
+#: includes/widgets/widget-ads.php:220 includes/widgets/widget-ads.php:222
+#: includes/widgets/widget-ads.php:224 includes/widgets/widget-ads.php:226
+#: includes/widgets/widget-ads.php:228 includes/widgets/widget-ads.php:230
+#: includes/widgets/widget-ads.php:232 includes/widgets/widget-ads.php:234
+#: includes/widgets/widget-ads.php:236 includes/widgets/widget-ads.php:238
+#: includes/widgets/widget-ads.php:240 includes/widgets/widget-ads.php:242
+#: includes/widgets/widget-ads.php:244 includes/widgets/widget-ads.php:246
+#: includes/widgets/widget-ads.php:248 includes/widgets/widget-ads.php:250
+msgid "Banner"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:60
+msgid ""
+"Before generating a new image, you must extend the image canvas using the "
+"draggable anchors."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:59
+msgid ""
+"Before generating a new image, you must make a rough sketch of the object "
+"you want to add."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:58
+msgid ""
+"Before generating a new image, you must paint the area of the image you want "
+"to modify."
+msgstr ""
+
+#: ai-app/i18n/authorization.php:12
+msgid ""
+"Before you can generate Text using the Divi AI you must authenticate your "
+"Elegant Themes subscription."
+msgstr ""
+
+#. Name of the template
+#: page-template-blank.php:2
+msgid "Blank Page"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:149
+msgid "Blog Post"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:119 ai-app/i18n/user-prompt.php:228
+msgid "Body Font"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:121 ai-app/i18n/user-prompt.php:232
+msgid "Body Font Color"
+msgstr ""
+
+#: includes/functions/choices.php:9
+msgid "Bold"
+msgstr ""
+
+#: includes/functions/choices.php:184
+msgid "Bottom"
+msgstr ""
+
+#: includes/functions/choices.php:149
+msgid "Bottom to Top"
+msgstr ""
+
+#: onboarding/i18n/result.php:25 onboarding/i18n/dashboard.php:36
+msgid "Browse All Divi Docs"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:61
+msgid "Browse The Marketplace"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:31
+msgid "Brush Blur"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:32
+msgid "Brush Color"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:29
+msgid "Brush Size"
+msgstr ""
+
+#: includes/builder/feature/woocommerce-modules.php:526
+msgid "Build From Scratch"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:224
+msgid "Build Your Page With AI"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:89
+msgid "Building Your Website"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:148
+msgid "Button"
+msgstr ""
+
+#: onboarding/i18n/result.php:29 onboarding/i18n/dashboard.php:84
+msgid "Cancel"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:25
+msgid "Canvas Size"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:126
+msgid "Cartoon"
+msgstr ""
+
+#: includes/functions/choices.php:59
+msgid "Centered"
+msgstr ""
+
+#: includes/functions/choices.php:60
+msgid "Centered Inline Logo"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:87
+msgid "Change Image"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:6
+msgid "Change Image Style"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:7
+msgid "Change Tone"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:62
+msgid "Characters"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:45
+msgid "Chat With An Expert"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:71
+msgid "Choose A Starter Site"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:13
+msgid "Choose how many times bigger you want your upscaled image to be."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:9
+msgid "Choose Style"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:166
+msgid "Choose the aspect ratio that will be used for the generated image."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:26
+msgid ""
+"Choose the size of your new image. Blank areas of the canvas outside the "
+"bounds of your original image will be filled in with AI."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:8
+msgid "Choose Type"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:169
+msgid ""
+"Choose what style of image you would like to create. Or, select none and "
+"describe the style of image in your prompt."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:156 ai-app/i18n/user-prompt.php:49
+msgid "Close"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:110
+msgid "Comic Book"
+msgstr ""
+
+#: comments.php:18
+msgid "Comments"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:90
+msgid "Concept Art"
+msgstr ""
+
+#: onboarding/i18n/result.php:19
+msgid "Configuring Theme Options"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:55
+msgid "Content Length"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:10
+msgid "Content Results"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:11
+msgid "Content Type"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:4
+msgid "Continue Editing"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:143
+#, php-format
+msgid "Creating %1$s Page"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:237
+msgid "Creating Imagery"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:93
+msgid "Creating Your Menu"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:141
+msgid "Creative"
+msgstr ""
+
+#: options_divi.php:373
+msgid "Critical CSS"
+msgstr ""
+
+#: options_divi.php:377
+msgid ""
+"Critical CSS greatly improves website load times and Google PageSpeed scores "
+"by deferring non-critical styles and eliminating render-blocking CSS "
+"requests."
+msgstr ""
+
+#: options_divi.php:380
+msgid "Critical Threshold Height"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:127 ai-app/i18n/user-prompt.php:249
+msgid "Custom"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:156
+msgid "Custom Size"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:115 ai-app/i18n/user-prompt.php:226
+msgid "Customize Fonts and Colors"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:75
+msgid "Customize Your Website and Select Your Pages"
+msgstr ""
+
+#: onboarding/onboarding.php:130 onboarding/onboarding.php:132
+#: onboarding/onboarding.php:133
+msgid "Dashboard"
+msgstr ""
+
+#: includes/functions/choices.php:165
+msgid "Dashed"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:126 includes/functions/choices.php:42
+#: includes/functions/choices.php:58 ai-app/i18n/user-prompt.php:159
+#: includes/builder/feature/woocommerce-modules.php:527
+msgid "Default"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:160
+msgid "Default Website Template"
+msgstr ""
+
+#: options_divi.php:437
+msgid "Defer Additional Third Party Scripts"
+msgstr ""
+
+#: options_divi.php:402
+msgid "Defer Gutenberg Block CSS"
+msgstr ""
+
+#: options_divi.php:423
+msgid "Defer jQuery And jQuery Migrate"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:117
+msgid ""
+"Define custom fonts and colors below or leave empty to let AI choose for you"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:218
+msgid ""
+"Define how much influence your reference image has over the generated image. "
+"The less influence you give to the reference image, the more impact your "
+"image description will have."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:253
+msgid ""
+"Define your default fonts and colors or leave empty to let AI choose for you."
+" The settings you define here will be used by default when you generate your "
+"next layout."
+msgstr ""
+
+#: onboarding/i18n/result.php:27
+msgid "Delete"
+msgstr ""
+
+#: onboarding/i18n/result.php:13
+msgid "Delete Page"
+msgstr ""
+
+#: onboarding/i18n/result.php:32 ai-app/i18n/user-prompt.php:173
+msgid "Describe The Page You Want Divi AI To Create"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:174
+msgid ""
+"Describe the page you want Divi AI to create. If there are specific sections,"
+" colors or fonts you want to use, let it know! Or, keep it simple and let "
+"Divi AI run with it."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:256
+msgid "Describe The Section You Want Divi AI To Create"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:257
+msgid ""
+"Describe the section you want Divi AI to create. If there are specific "
+"elements, colors or fonts you want to use, let it know! Or, keep it simple "
+"and let Divi AI run with it."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:145
+msgid "Designing Layout"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:86
+msgid "Digital Painting"
+msgstr ""
+
+#: options_divi.php:395
+msgid "Disable WordPress Emojis"
+msgstr ""
+
+#: includes/widgets/widget-about.php:4
+msgid "Displays About Me Information"
+msgstr ""
+
+#: includes/widgets/widget-adsense.php:4
+msgid "Displays Adsense Ads"
+msgstr ""
+
+#: includes/widgets/widget-ads.php:4
+msgid "Displays Advertisements"
+msgstr ""
+
+#. Name of the theme
+msgid "Divi"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:52
+msgid "Divi AI"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:128 ai-app/i18n/user-prompt.php:247
+msgid "Divi AI Default"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:252
+msgid "Divi AI Default Styles"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:211
+msgid "Divi AI is finalizing your images! Please stand by."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:210
+msgid ""
+"Divi AI Server is too busy right now. Please try again in a few minutes."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:262
+msgid ""
+"Divi AI will fill your layouts with relevant photos and images automatically."
+" Using stock photos is the fastest and most reliable option. You can also "
+"generate completely unique images using AI, which takes longer but can "
+"result in a wider variety of unique images."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:111
+msgid ""
+"Divi AI will fill your pages with relevant photos and images automatically. "
+"Using stock photos is the fastest and most reliable option. You can also "
+"generate completely unique images using AI, which takes longer. "
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:62
+msgid "Divi Cloud"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:103
+msgid ""
+"Divi has been installed and activated. Next, you must activate your license "
+"so that your website can receive updates. Click the button below to log in "
+"to your Elegant Themes account and automatically activate this installation."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:21
+msgid "Divi is up to date"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:68
+msgid "Divi Lifetime"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:60
+msgid "Divi Marketplace"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:9
+msgid "Divi Overview"
+msgstr ""
+
+#: includes/builder/feature/BlockEditorIntegration.php:671
+msgid "Divi Page Settings"
+msgstr ""
+
+#: onboarding/onboarding.php:758 onboarding/i18n/dashboard.php:47
+msgid "Divi Quick Sites"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:64
+msgid "Divi Teams"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:29
+msgid "Divi Theme Templates"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:66
+msgid "Divi VIP"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:31
+msgid "Documentation"
+msgstr ""
+
+#: includes/functions/choices.php:164
+msgid "Dotted"
+msgstr ""
+
+#: includes/functions/choices.php:166
+msgid "Double"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:102
+msgid "Drawing"
+msgstr ""
+
+#: options_divi.php:352
+msgid "Dynamic CSS"
+msgstr ""
+
+#: options_divi.php:356
+msgid ""
+"Dynamic CSS greatly reduces CSS file size by dynamically generating only the "
+"assets necessary for the features and modules you use. This eliminates all "
+"file bloat and greatly improves load times."
+msgstr ""
+
+#: options_divi.php:359
+msgid "Dynamic Icons"
+msgstr ""
+
+#: options_divi.php:388
+msgid "Dynamic JavaScript Libraries"
+msgstr ""
+
+#: options_divi.php:345
+msgid "Dynamic Module Framework"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:109
+msgid "Ecommerce"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:6
+msgid "Edit Image"
+msgstr ""
+
+#. Author of the theme
+msgid "Elegant Themes"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:19
+msgid "Enable API Key"
+msgstr ""
+
+#: options_divi.php:413
+msgid ""
+"Enable caching of Google Fonts and load them inline. This reduces render-"
+"blocking requests and improves page load times."
+msgstr ""
+
+#: options_divi.php:349
+msgid ""
+"Enable this to allow the Divi Framework to only load the modules that are "
+"used on the page, and process the logic for the features in use."
+msgstr ""
+
+#: options_divi.php:420
+msgid ""
+"Enabling this option will lower the size of Google Fonts and improve load "
+"times, however it will limit Google Fonts support in some very old browsers. "
+"You can turn this off to increase support for older browsers at a slight "
+"cost to performance."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:10
+msgid "Enhance"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:51
+msgid "Enhance Image"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:49
+msgid "Enhancement Strength"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:43
+msgid "Enhancements"
+msgstr ""
+
+#: options_divi.php:430
+msgid "Enqueue jQuery Compatibility Script"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:18
+msgid "Enter new API Key"
+msgstr ""
+
+#: onboarding/i18n/result.php:33
+msgid "Enter which type of page you want."
+msgstr ""
+
+#: ai-app/i18n/authorization.php:4
+msgid "Enter your ET Account API Key."
+msgstr ""
+
+#: ai-app/i18n/authorization.php:5
+msgid "Enter your ET Account Username."
+msgstr ""
+
+#: onboarding/i18n/result.php:34
+msgid "Enter your page title"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:139
+msgid ""
+"Enter your website name, which will be used for meta titles and throughout "
+"your website content."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:140
+msgid ""
+"Enter your website slogan, which will be used in meta descriptions and as "
+"context for Divi AI."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:69 ai-app/i18n/user-prompt.php:50
+msgid "Error"
+msgstr ""
+
+#: includes/widgets/widget-about.php:6
+msgid "ET About Me Widget"
+msgstr ""
+
+#: includes/widgets/widget-adsense.php:6
+msgid "ET Adsense Widget"
+msgstr ""
+
+#: includes/widgets/widget-ads.php:6
+msgid "ET Advertisement"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:56
+msgid "Exactly"
+msgstr ""
+
+#: onboarding/i18n/result.php:35 ai-app/i18n/user-prompt.php:175
+msgid ""
+"Example: Create a services page that describes our solar installation "
+"services, including testimonials and a contact form to collect leads"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:258
+msgid ""
+"Example: Create a services section that describes our solar installation "
+"services."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:116 ai-app/i18n/user-prompt.php:178
+msgid ""
+"Example: Our company, Sunset Solar, is a solar panel installation company "
+"serving the San Francisco Bay Area"
+msgstr ""
+
+#: includes/functions/choices.php:75
+msgid "Expand"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:8
+msgid "Extend"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:27
+msgid "Extend Image"
+msgstr ""
+
+#: includes/social_icons.php:6
+msgid "Facebook"
+msgstr ""
+
+#: includes/functions/choices.php:74
+msgid "Fade"
+msgstr ""
+
+#: includes/functions/choices.php:150
+msgid "Fade In"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:150
+msgid "Fetching Pages"
+msgstr ""
+
+#: onboarding/i18n/result.php:38
+msgid "Fetching Pages..."
+msgstr ""
+
+#: includes/functions/choices.php:212
+msgid "Fixed"
+msgstr ""
+
+#: includes/functions/choices.php:77
+msgid "Flip"
+msgstr ""
+
+#: includes/functions/sidebars.php:13 includes/functions/sidebars.php:22
+#: includes/functions/sidebars.php:31 includes/functions/sidebars.php:40
+#: includes/functions/sidebars.php:49 includes/functions/sidebars.php:58
+msgid "Footer Area"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:205
+msgid "for free. Upgrade to enjoy"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:77
+msgid "Formal"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:201
+msgid "Free Trial"
+msgstr ""
+
+#: includes/functions/choices.php:62
+msgid "Fullscreen"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:143
+msgid "Funny"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:12
+msgid "Generate"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:137
+msgid "Generate & Publish My Website"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:48
+msgid "Generate A New Site"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:17
+msgid "Generate Code"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:72
+msgid "Generate Four More"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:13
+msgid "Generate Image With AI"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:113 ai-app/i18n/user-prompt.php:264
+msgid "Generate Images With AI (Slower)"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:225
+msgid "Generate Layout"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:19
+msgid "Generate Modified Image"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:14
+msgid "Generate More Like This One"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:104
+msgid "Generate My Website"
+msgstr ""
+
+#: onboarding/i18n/result.php:30
+msgid "Generate Page"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:15 ai-app/i18n/user-prompt.php:188
+msgid "Generate Prompt With AI"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:259
+msgid "Generate Section"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:255
+msgid "Generate Section With AI"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:16
+msgid "Generate Text"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:42
+msgid "Generate Your Site With AI"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:18 ai-app/i18n/user-prompt.php:187
+msgid "Generating"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:142
+#, php-format
+msgid "Generating %1$s Pages"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:147 ai-app/i18n/user-prompt.php:19
+msgid "Generating Images"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:235
+msgid "Generating Layout"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:260
+msgid "Generating Section"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:99
+msgid "Generating Site Outline"
+msgstr ""
+
+#: onboarding/i18n/result.php:37
+#, php-format
+msgid "Generating Your %1$s Page"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:141
+msgid "Generating Your Menu"
+msgstr ""
+
+#: onboarding/i18n/result.php:36
+msgid "Generating..."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:54
+msgid ""
+"Get access to hundreds of new Divi modules and thousands of additional "
+"layouts and child themes."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:70
+msgid "Get Divi For Life"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:57
+msgid ""
+"Get live chat support with response times under 30 minutes plus bigger "
+"discounts in the Divi Marketplace."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:136 ai-app/i18n/user-prompt.php:177
+msgid ""
+"Give Divi AI general information about your website or business. The more "
+"context it has about you and your goals, the better layouts it will create "
+"and the more relevant content it will write."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:196
+msgid ""
+"Give you content a unique spin by telling Divi AI what tone of voice to use."
+msgstr ""
+
+#: includes/functions/choices.php:43
+msgid "Green"
+msgstr ""
+
+#: includes/functions/choices.php:167
+msgid "Groove"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:20
+msgid "Guide Me"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:45
+msgid "Harmonize And Remove Artifacts"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:53
+msgid ""
+"Harness the power of AI and unlock unlimited text, image, code, layout and "
+"website generation."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:118 ai-app/i18n/user-prompt.php:227
+msgid "Heading Font"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:120 ai-app/i18n/user-prompt.php:231
+msgid "Heading Font Color"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:21 ai-app/i18n/user-prompt.php:32
+#: ai-app/i18n/ai-image-editor.php:17
+msgid "Height"
+msgstr ""
+
+#: options_divi.php:382
+msgid "High"
+msgstr ""
+
+#: header.php:210 header.php:288 theme-header.php:173 theme-header.php:251
+msgid "Home"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:52
+msgid "How would you like to change the style of this element?"
+msgstr ""
+
+#. Author URI of the theme
+msgid "http://www.elegantthemes.com"
+msgstr ""
+
+#. URI of the theme
+msgid "http://www.elegantthemes.com/gallery/divi/"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:76
+msgid "Humorous"
+msgstr ""
+
+#: options_divi.php:406
+msgid ""
+"If a page is built with the Divi Builder, the Gutenberg block CSS file is "
+"moved from the header to the footer. Since the file is most likely not used, "
+"we can load it later. This removes a render blocking request and improving "
+"performance."
+msgstr ""
+
+#: includes/widgets/widget-ads.php:251
+msgid ""
+"If you don't want to display some banners - leave approptiate fields blank"
+msgstr ""
+
+#: includes/widgets/widget-about.php:46 includes/widgets/widget-ads.php:188
+#: includes/widgets/widget-ads.php:196 includes/widgets/widget-ads.php:204
+#: includes/widgets/widget-ads.php:212 includes/widgets/widget-ads.php:220
+#: includes/widgets/widget-ads.php:228 includes/widgets/widget-ads.php:236
+#: includes/widgets/widget-ads.php:244
+msgid "Image"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:22
+msgid "Image Description"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:14
+msgid "Image Dimensions"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:20
+msgid "Image Fill Description"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:12
+msgid "Image Scale"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:35
+msgid "Image Selection"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:23
+msgid "Image Size"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:36
+msgid "Image Sketch"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:24
+msgid "Image Style"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:25
+msgid "Image Type"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:57
+msgid "Image URL or base64 string is required."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:110 ai-app/i18n/user-prompt.php:261
+msgid "Images"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:198
+msgid ""
+"Images stored on a different website cannot be used as reference. The issue "
+"can be resolved by uploading the image to the WordPress media library."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:95
+#, php-format
+msgid "Importing %1$s Page"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:159
+msgid "Importing Customizer Settings"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:144
+msgid "Importing Pages"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:158
+msgid "Importing Presets"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:97
+msgid "Importing Theme Builder"
+msgstr ""
+
+#: options_divi.php:409
+msgid "Improve Google Fonts Loading"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:47
+msgid "Increase Contrast"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:48
+msgid "Increase Detail"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:46
+msgid "Increase Saturation "
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:75 ai-app/i18n/user-prompt.php:142
+msgid "Informative"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:76
+msgid ""
+"Input your website information and select which pages you want to have on "
+"your website."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:106
+msgid ""
+"Input your website information and tell Divi AI about your website or "
+"business. The information you provide will be used to generate content, "
+"images and make design decisions."
+msgstr ""
+
+#: ai-app/i18n/ai-code.php:5
+msgid "Insert Code at Cursor"
+msgstr ""
+
+#: includes/functions/choices.php:169
+msgid "Inset"
+msgstr ""
+
+#: includes/social_icons.php:21
+msgid "Instagram"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:108
+msgid "Install and Configure WooCommerce"
+msgstr ""
+
+#: onboarding/i18n/result.php:44
+msgid "Install WooCommerce Plugin"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:91
+msgid "Installing WooCommerce"
+msgstr ""
+
+#: ai-app/i18n/authorization.php:11
+msgid "Invalid API Key or Username"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:56
+msgid ""
+"Invite your team members and clients and give them full access to your "
+"entire suite of Divi services."
+msgstr ""
+
+#: includes/functions/choices.php:10 includes/functions/choices.php:27
+msgid "Italic"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:154
+msgid "Landscape (8:5)"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:191
+msgid "Language"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:192
+msgid "Language of Prompt"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:193
+msgid "Language of Website"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:59
+msgid "Learn About Divi AI"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:63
+msgid "Learn About Divi Cloud"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:65
+msgid "Learn About Divi Teams"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:67
+msgid "Learn About Divi VIP"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:46
+msgid "Learn About VIP Support"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:199
+msgid "Learn More"
+msgstr ""
+
+#: comments.php:59
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: includes/functions/choices.php:134
+msgid "Left"
+msgstr ""
+
+#: includes/functions/choices.php:146
+msgid "Left to Right"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:69
+msgid "Lengthen"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:125
+msgid "Let AI Choose"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:242
+msgid "Let AI Choose For Me"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:37
+msgid "Let’s Build Your Divi Website!"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:51
+msgid "Level Up Your Divi Toolkit"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:207
+msgid "Level up your efficiency with limitless AI content and image requests."
+msgstr ""
+
+#: options_divi.php:416
+msgid "Limit Google Fonts Support For Legacy Browsers"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:65
+msgid "List Items"
+msgstr ""
+
+#: options_divi.php:366
+msgid "Load Dynamic Stylesheet In-line"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:100 onboarding/i18n/dashboard.php:102
+msgid "Login to activate your license"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:79
+msgid "Logo"
+msgstr ""
+
+#: options_divi.php:382
+msgid "Low"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:26
+msgid "Manage Pages"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:28
+msgid "Manage Posts"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:30
+msgid "Manage Templates"
+msgstr ""
+
+#: onboarding/i18n/result.php:16
+msgid "Manage Theme Templates"
+msgstr ""
+
+#: onboarding/i18n/result.php:14
+msgid "Manage Website Pages"
+msgstr ""
+
+#: onboarding/i18n/result.php:20 onboarding/i18n/dashboard.php:35
+msgid "Managing Website Styles"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:57
+msgid "Maximum"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:61
+msgid "Maximum canvas size is 8192px"
+msgstr ""
+
+#: options_divi.php:382
+msgid "Medium"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:39
+msgid "Modification Strength"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:52
+msgid "Modification Type"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:7
+msgid "Modify"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:53
+msgid "Modify Element"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:26
+msgid "Modify Selected Image"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:38
+msgid "Modify the reference image with a loose sketch"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:27
+msgid "Modify With AI"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:28
+msgid "Mood & Lighting"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:33 ai-app/i18n/user-prompt.php:189
+msgid "More Options"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:34
+msgid "Must Use Keywords"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:49
+msgid ""
+"Need help getting started with Divi? Our support team is available around "
+"the clock to help you with anything and everything Divi related."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:35
+msgid "New Description"
+msgstr ""
+
+#: comments.php:24 comments.php:37
+msgid "Newer Comments <span class=\"meta-nav\">&rarr;</span>"
+msgstr ""
+
+#: includes/navigation.php:3
+msgid "Next Entries &raquo;"
+msgstr ""
+
+#: single-project.php:74
+msgctxt "Next post link"
+msgid "&rarr;"
+msgstr ""
+
+#: includes/functions/choices.php:121
+msgid "No"
+msgstr ""
+
+#: includes/functions/choices.php:151
+msgid "No Animation"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:138
+msgid "No Context"
+msgstr ""
+
+#: includes/functions/choices.php:196
+msgid "No Repeat"
+msgstr ""
+
+#: includes/no-results.php:8
+msgid "No Results Found"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:130
+msgid "None"
+msgstr ""
+
+#: onboarding/helpers.php:22
+msgid "Onboarding Primary Menu"
+msgstr ""
+
+#: options_divi.php:392
+msgid ""
+"Only load external JavaScript libraries when they are needed by a specific "
+"Divi modules on the page. This removes unused JavaScript from the main "
+"scripts bundle and improves load times."
+msgstr ""
+
+#: includes/widgets/widget-ads.php:185
+msgid "Open in a new window"
+msgstr ""
+
+#. If there are characters in your language that are not
+#. supported by Open Sans, translate this to 'off'. Do not translate
+#. into your own language.
+#: core/functions.php:247
+msgctxt "Open Sans font: on or off"
+msgid "on"
+msgstr ""
+
+#: includes/functions/choices.php:44
+msgid "Orange"
+msgstr ""
+
+#: includes/functions/choices.php:170
+msgid "Outset"
+msgstr ""
+
+#: onboarding/i18n/result.php:39
+msgid "Page Generated Successfully"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:149
+msgid "Page Name"
+msgstr ""
+
+#: onboarding/i18n/result.php:31
+msgid "Page Title"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:81
+msgid "Pages"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:25
+msgid "Pages Built With Divi"
+msgstr ""
+
+#: page-template-blank.php:52 page.php:49 single.php:135 single-project.php:56
+msgid "Pages:"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:33
+msgid "Paint Color"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:37
+msgid "Paint over the area of the image that you would like to modify"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:30
+msgid "Paintbrush Size"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:118
+msgid "Painting"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:146
+msgid "Paragraph"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:64
+msgid "Paragraphs"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:82
+msgid "Photo"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:132 ai-app/i18n/user-prompt.php:181
+msgid "Pick a color for your headings, or let Divi AI choose one for you."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:133 ai-app/i18n/user-prompt.php:182
+msgid ""
+"Pick a color to use for things like paragraphs, or let Divi AI choose one "
+"for you."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:40
+msgid ""
+"Pick a handcrafted Starter Site created by our team. Then, jump into your "
+"finished website and customize the content."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:72
+msgid ""
+"Pick the starter site that best suits your website. Every Starter Site can "
+"be used for any type of website. Once your website is generated, you can "
+"easily customize the content and styles using the Divi Builder."
+msgstr ""
+
+#: includes/functions/choices.php:45
+msgid "Pink"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:155
+msgid "Portrait (3:4)"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:27
+msgid "Posts Built With Divi"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:74
+#, php-format
+msgid "Preview %1$s"
+msgstr ""
+
+#: single-project.php:73
+msgctxt "Previous post link"
+msgid "&larr;"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:122 ai-app/i18n/user-prompt.php:233
+msgid "Primary Color"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:238
+msgid "Processing Imagery"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:154
+msgid "Purchase A Divi AI Membership"
+msgstr ""
+
+#: includes/functions/choices.php:46
+msgid "Red"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:41
+msgid "Reference Content"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:215
+msgid "Reference Image (Optional)"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:217
+msgid "Reference Image Influence"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:36
+msgid "Refine Result"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:37
+msgid "Refine your prompt"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:38
+msgid "Regenerate"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:86
+msgid "Remove"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:20
+msgid "Renew Subscription"
+msgstr ""
+
+#: ai-app/i18n/ai-code.php:4
+msgid "Replace Existing Code"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:162
+msgid "request it here"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:18
+msgid "Reset"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:78
+msgid "Respectful"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:39
+msgid "Results"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:153 ai-app/i18n/user-prompt.php:68
+msgid "Retry"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:40
+msgid "Rewrite to be more engaging"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:41
+msgid "Rewrite With AI"
+msgstr ""
+
+#: includes/functions/choices.php:168
+msgid "Ridge"
+msgstr ""
+
+#: includes/functions/choices.php:133
+msgid "Right"
+msgstr ""
+
+#: includes/functions/choices.php:147
+msgid "Right to Left"
+msgstr ""
+
+#: includes/social_icons.php:33
+msgid "RSS"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:55
+msgid ""
+"Save your Divi assets to the cloud and access them from any website. "
+"Collaborate with your team in the cloud."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:98
+msgid "Saving Theme Builder"
+msgstr ""
+
+#: includes/functions/choices.php:211
+msgid "Scroll"
+msgstr ""
+
+#: header.php:158 header.php:338 theme-header.php:121 theme-header.php:301
+msgid "Search &hellip;"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:124 ai-app/i18n/user-prompt.php:230
+msgid "Search Fonts"
+msgstr ""
+
+#: header.php:160 header.php:340 theme-header.php:123 theme-header.php:303
+msgid "Search for:"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:123 ai-app/i18n/user-prompt.php:234
+msgid "Secondary Color"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:134 ai-app/i18n/user-prompt.php:183
+msgid ""
+"Select a primary color, or let Divi AI choose a great color for you. The "
+"primary color is used through the layout, such as background colors, button "
+"colors, etc."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:135 ai-app/i18n/user-prompt.php:184
+msgid ""
+"Select a secondary color, or let Divi AI choose a great color for you. The "
+"secondary color is used through the layout as a secondary accent color, such "
+"as for icon colors, text highlights, etc."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:41
+msgid "Select a Website Template"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:34
+msgid "Select All"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:229
+msgid "Select Font"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:42
+msgid "Select Mood"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:82
+msgid ""
+"Select the pages that you want to add to your website. You can select from "
+"pre-build pages with custom layouts, and add your own pages that will be "
+"built using a simple template."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:138
+msgid ""
+"Select this option if you plan to sell products on your website. We will "
+"install WooCommerce and configure your cart and checkout pages."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:44
+msgid ""
+"Select your desired enhancements. Your image will be sent back through Divi "
+"AI and re-imagined to achieve the desired result."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:63
+msgid "Sentences"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:168
+msgid "Set the height of image in pixels."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:167
+msgid "Set the width of image in pixels."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:83
+msgid "Shop (selecting this will install WooCommerce)"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:70
+msgid "Shorten"
+msgstr ""
+
+#: includes/functions/sidebars.php:4
+msgid "Sidebar"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:71
+msgid "Simplify"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:43
+msgid ""
+"Simply describe your website, sit back, relax, and let Divi AI create your "
+"entire website for you in less than 2 minutes."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:77
+msgid "Site Name"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:78
+msgid "Site Slogan"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:30
+msgid "Size"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:85
+msgid "Skip This Step & Build Manually"
+msgstr ""
+
+#: includes/functions/choices.php:76
+msgid "Slide"
+msgstr ""
+
+#: includes/functions/choices.php:61
+msgid "Slide In"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Smart. Flexible. Beautiful. Divi is the most powerful theme in our "
+"collection."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:150
+msgid "Social Media Post"
+msgstr ""
+
+#: includes/functions/choices.php:163
+msgid "Solid"
+msgstr ""
+
+#: options_divi.php:434
+msgid ""
+"Some third party scripts may be incorrectly enqueued without declaring "
+"jQuery as dependency. If jQuery is deferred, these scripts could break. If "
+"you are experiencing console errors after enabling the \"Defer jQuery And "
+"jQuery Migrate\" option, you can enable this option, which will load an "
+"additional compatibility script that will attempt to solve the issue. You "
+"can turn this feature off if everything is working fine without it."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:155
+msgid "Something went wrong"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:197
+msgid "Something went wrong. Please try again later or try different request."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:153
+msgid "Square (1:1)"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:5
+msgid "Start Over"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:73
+#, php-format
+msgid "Start With %1$s"
+msgstr ""
+
+#: ai-app/i18n/authorization.php:9
+msgid "Submit"
+msgstr ""
+
+#: comments.php:59
+msgid "Submit a Comment"
+msgstr ""
+
+#: comments.php:59
+msgid "Submit Comment"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:216
+msgid ""
+"Supply Divi AI with a reference image. This image will be combined with your "
+"image description to create the final image. Reference images are a great "
+"way to inform Divi AI about a desired composition or style while altering "
+"the subject matter of the reference image using your image description."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:164
+msgid ""
+"Supply Divi AI with additional context. The chosen context will alter the "
+"results and help Divi AI create relevant content."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:44
+msgid "Support"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:185
+msgid "Tell Divi AI about the content you would like it to write."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:186
+msgid "Tell Divi AI about the image you would like it to create."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:107
+msgid "Tell Divi AI About Your Website"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:176
+msgid "Tell Divi AI About Your Website (Optional)"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:171
+msgid ""
+"Tell Divi AI how long you want the content it generates to be. The output "
+"will be close to, but not exactly equal to, the length you define."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:24
+msgid ""
+"Tell Divi AI how you would like it to fill in the blank area of your "
+"expanded image."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:22
+msgid ""
+"Tell Divi AI how you would like to change the image. Your changes will be "
+"applied to the area you select using the Image Selection or Image Sketch "
+"interface."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:165
+msgid ""
+"Tell Divi AI what kind of image you want it to create. Be as descriptive as "
+"you like!"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:161
+msgid ""
+"Tell Divi AI what you want it to write about. Talk to it like you would a "
+"person."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:162
+msgid ""
+"Tell Divi AI what you want to achieve using custom code. Divi AI will "
+"respond appropriately based on the element and code field you are editing."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:105
+msgid "Tell Us About Your Website"
+msgstr ""
+
+#: includes/widgets/widget-about.php:48
+msgid "Text"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:131 ai-app/i18n/user-prompt.php:180
+msgid ""
+"The body font will be used for all text blocks throughout the layout. Let AI "
+"pick a great font for you, or choose one yourself."
+msgstr ""
+
+#: options_divi.php:363
+msgid ""
+"The Divi icon font is broken up into various subsets. These subsets are "
+"loaded only when needed based on the modules and features used on each page. "
+"If you need access to the entire icon font on all pages (for example, if you "
+"are using our icon font in your child theme), then you can disable this "
+"option and load the entire icon font library on all pages."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:17
+msgid ""
+"The Elegant Themes API key you entered is invalid. Please make sure that "
+"your API has been entered correctly and that it is enabled in your account."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:15
+msgid ""
+"The Elegant Themes username you entered is invalid. Please enter a valid "
+"username to receive product updates. If you forgot your username you can"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:130 ai-app/i18n/user-prompt.php:179
+msgid ""
+"The heading font will be used for all headings throughout the layout. Let AI "
+"pick a great font for you, or choose one yourself."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:50
+msgid ""
+"The higher the enhancement strength, the more power is given to Divi AI to "
+"re-imagine the original image. A higher strength will increase the "
+"enhancement effect, but it will also result in greater changes to the "
+"original subject matter."
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:40
+msgid ""
+"The higher the modification strength, the more power your prompt has to "
+"modify the original image. Reducing the strength will result in more minimal "
+"changes."
+msgstr ""
+
+#: includes/no-results.php:9
+msgid ""
+"The page you requested could not be found. Try refining your search, or use "
+"the navigation above to locate the post."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:220
+msgid "The size of the image must be less than 10MB."
+msgstr ""
+
+#: onboarding/i18n/result.php:41
+msgid ""
+"The WooCommerce plugin failed to install during the website generation "
+"process. You must install and activate the plugin manually."
+msgstr ""
+
+#: onboarding/i18n/result.php:42
+msgid ""
+"The WooCommerce plugin was installed but failed to activate during the "
+"website generation process. Visit the Plugins page to activate WooCommerce "
+"manually."
+msgstr ""
+
+#: onboarding/i18n/result.php:26
+msgid "Theme Templates"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:170
+msgid ""
+"These words will be forced to appear in the content. This is useful for SEO "
+"when optimizing for specific keywords, for example."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:137
+msgid "This Module Content"
+msgstr ""
+
+#: options_divi.php:370
+msgid ""
+"This option dequeues the Divi style.css file and prints the contents in-line."
+" This removes a render blocking request and improves the PageSpeed scores of "
+"individual pages. However, it also prevents the style.css file from being "
+"cached. Since the stylesheet is small, it's recommended to keep this option "
+"enabled."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:135
+msgid "This Page Content"
+msgstr ""
+
+#: comments.php:4
+msgid "This post is password protected. Enter the password to view comments."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:136
+msgid "This Section Content"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:14
+msgid ""
+"This website is linked to your Divi subscriptions and ready to receive the "
+"latest Divi updates."
+msgstr ""
+
+#: includes/functions/choices.php:197
+msgid "Tile"
+msgstr ""
+
+#: includes/functions/choices.php:198
+msgid "Tile Horizontally"
+msgstr ""
+
+#: includes/functions/choices.php:199
+msgid "Tile Vertically"
+msgstr ""
+
+#: includes/widgets/widget-about.php:44 includes/widgets/widget-ads.php:180
+#: includes/widgets/widget-ads.php:192 includes/widgets/widget-ads.php:200
+#: includes/widgets/widget-ads.php:208 includes/widgets/widget-ads.php:216
+#: includes/widgets/widget-ads.php:224 includes/widgets/widget-ads.php:232
+#: includes/widgets/widget-ads.php:240 includes/widgets/widget-ads.php:248
+#: includes/widgets/widget-adsense.php:47 ai-app/i18n/user-prompt.php:147
+msgid "Title"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:55
+msgid ""
+"To modify or add to an element that already exists in the image, choose "
+"Modify Element. To add something brand new and unrelated to the original "
+"image, choose Add Element."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:43
+msgid "Tone of Voice"
+msgstr ""
+
+#: includes/functions/choices.php:182
+msgid "Top"
+msgstr ""
+
+#: includes/functions/choices.php:148
+msgid "Top to Bottom"
+msgstr ""
+
+#: comments.php:43
+msgid "Trackbacks/Pingbacks"
+msgstr ""
+
+#: onboarding/i18n/result.php:17
+msgid "Tutorials & Documentation"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:151
+msgid "Uh Oh! Something Went Wrong"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:254
+msgid "Unable to generate shortcode. Please try again later."
+msgstr ""
+
+#: includes/functions/choices.php:12 includes/functions/choices.php:29
+msgid "Underline"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:206
+msgid "unlimited usage."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:161
+msgid "Update"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:96
+msgid "Updating Website Information"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:202
+msgid "Upgrade"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:219
+msgid "Upgrade to Divi AI Unlimited"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:58
+msgid ""
+"Upgrade your Divi membership to Lifetime and use Divi on unlimited websites "
+"forever."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:80
+msgid "Upload a logo image to be used in your website header and footer."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:214
+msgid "Upload a Reference Image"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:88
+msgid "Upload your logo (optional)"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:157
+msgid "uploaded logo"
+msgstr ""
+
+#: includes/functions/choices.php:11 includes/functions/choices.php:28
+msgid "Uppercase"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:9
+msgid "Upscale"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:11
+msgid "Upscale Image"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:239
+msgid "Upscaling Images"
+msgstr ""
+
+#: includes/widgets/widget-ads.php:190 includes/widgets/widget-ads.php:198
+#: includes/widgets/widget-ads.php:206 includes/widgets/widget-ads.php:214
+#: includes/widgets/widget-ads.php:222 includes/widgets/widget-ads.php:230
+#: includes/widgets/widget-ads.php:238 includes/widgets/widget-ads.php:246
+msgid "Url"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:50
+msgid ""
+"Use Divi Quick Sites to generate a new website using Divi AI or premade Divi "
+"Starter Sites. Quick Sites will set up your entire site including custom "
+"pages, menu items, Theme Builder templates and more."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:38
+msgid ""
+"Use Divi Quick Sites to set up your site in less than 2 minutes. We will "
+"generate pages and content, set up your website info, and configure your "
+"menu, templates, styles and presets automatically. You can build your "
+"website using AI, or pick from handcrafted Starter Sites."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:114 ai-app/i18n/user-prompt.php:265
+msgid "Use Placeholder Images"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:39
+msgid "Use Pre-Made Starter Site"
+msgstr ""
+
+#: includes/widgets/widget-ads.php:183
+msgid "Use Relative Image Paths"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:28
+msgid "Use selection as reference"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:112 ai-app/i18n/user-prompt.php:263
+msgid "Use Stock Images (Faster)"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:53
+msgid "Use This Code"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:44
+msgid "Use This Image"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:45
+msgid "Use This Text"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:42
+msgid ""
+"Use your original image as reference in the selected area. Changes will be "
+"more seamlessly integrated into the modified image."
+msgstr ""
+
+#: ai-app/i18n/authorization.php:8
+msgid "Username"
+msgstr ""
+
+#: onboarding/i18n/result.php:23 onboarding/i18n/dashboard.php:34
+msgid "Using Divi AI"
+msgstr ""
+
+#: onboarding/i18n/result.php:24
+msgid "Using Divi Cloud"
+msgstr ""
+
+#: onboarding/i18n/result.php:18 onboarding/i18n/dashboard.php:32
+msgid "Using the Divi Builder"
+msgstr ""
+
+#: onboarding/i18n/result.php:22
+msgid "Using the Divi Library"
+msgstr ""
+
+#: onboarding/i18n/result.php:21 onboarding/i18n/dashboard.php:33
+msgid "Using the Divi Theme Builder"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:94
+msgid "Vector Graphic"
+msgstr ""
+
+#: includes/functions/choices.php:183
+msgid "Vertically Centered"
+msgstr ""
+
+#: onboarding/i18n/result.php:11
+msgid "View My Site"
+msgstr ""
+
+#: options_divi.php:441
+msgid ""
+"Warning: This can cause JavaScript errors in some cases and should be used "
+"with care. When enabled, scripts registered by plugins and themes will be "
+"deferred to improve performance and jQuery will always be loaded in the body."
+msgstr ""
+
+#: includes/functions/tutorials.php:1
+msgid "Watch video tutorials"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:114
+msgid "Watercolor"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:94
+msgid "Website Build Complete!"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:129 ai-app/i18n/user-prompt.php:243
+#: ai-app/i18n/user-prompt.php:248
+msgid "Website Default"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:251
+msgid "Website Description (Optional)"
+msgstr ""
+
+#: onboarding/i18n/result.php:12
+msgid "Website Pages"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:101
+msgid "Welcome to Divi!"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:46
+msgid "What are you writing about?"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:194
+msgid ""
+"What language should Divi AI write in? Divi AI can write in over 26 "
+"languages!"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:163
+msgid ""
+"What type of content are you writing? This will help Divi AI tailor the "
+"output to your desired format."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:51
+msgid "What would you like to create using custom code?"
+msgstr ""
+
+#: options_divi.php:385
+msgid ""
+"When Critical CSS is enabled, Divi determines an \"above the fold "
+"threshold\" and defers all styles for elements below the fold. However, this "
+"threshold is just a estimate and can vary on different devices. Increasing "
+"threshold height will deffer fewer styles, resulting in slightly slower load "
+"times but less of a chance for Cumulative Layout Shifts to occur. If you are "
+"experiencing CLS issues you can increase the threshold height."
+msgstr ""
+
+#: options_divi.php:427
+msgid ""
+"When possible, jQuery and jQuery Migrate will be moved to the body to speed "
+"up load times. If a third party plugin registers jQuery as a dependency, it "
+"will be moved back to the head."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:31 ai-app/i18n/user-prompt.php:47
+#: ai-app/i18n/ai-image-editor.php:16
+msgid "Width"
+msgstr ""
+
+#: includes/builder/module/FullwidthMenu.php:1125
+#: includes/builder/module/Menu.php:1118
+#, php-format
+msgctxt "WooCommerce items number"
+msgid "%1$s Item"
+msgid_plural "%1$s Items"
+msgstr[0] ""
+
+#: onboarding/i18n/result.php:43
+msgid "WooCommerce Plugin Status"
+msgstr ""
+
+#: options_divi.php:399
+msgid ""
+"WordPress loads it's own WordPress emojis. Modern browsers support native "
+"emojis, making WordPress's emojis unnecessary in most cases. Removing "
+"WordPress emojis removes unneeded assets and improves performance."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:61
+msgid "Words"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:48
+#, php-format
+msgid "Write %s With AI"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:146
+msgid "Writing Content"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:236
+msgid "Writing Text Content"
+msgstr ""
+
+#: includes/social_icons.php:13
+msgid "X"
+msgstr ""
+
+#: includes/functions/choices.php:120
+msgid "Yes"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:24
+msgid "You are using outdated version of Divi. New version is"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:23
+msgid "You are using the latest version of Divi."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:172
+msgid ""
+"You can continue to alter and improve the content that was generated by "
+"giving AI further instructions."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:204
+msgid "You can generate 10 layouts"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:203
+msgid "You can try out Divi AI 100 times"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:221
+msgid "You have to update Divi in order to use AI."
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:209
+msgid ""
+"Your Divi AI usage limit has been exceeded. Upgrade Divi AI membership to "
+"use Divi AI without any limits!"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:22
+msgid "Your Divi is outdated"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:11
+msgid "Your Divi license key has expired"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:10
+msgid "Your Divi license key is active"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:12
+msgid "Your Divi license key is invalid"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:13
+msgid "Your Elegant Themes username is invalid"
+msgstr ""
+
+#: ai-app/i18n/user-prompt.php:208
+msgid ""
+"Your free Divi AI usage limit has been exceeded. Purchase a Divi AI "
+"membership to use Divi AI without any limits!"
+msgstr ""
+
+#: ai-app/i18n/ai-image-editor.php:15
+msgid "Your image will be upscaled to the size defined here."
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:16
+msgid "Your license key has expired."
+msgstr ""
+
+#: onboarding/i18n/result.php:9
+msgid "Your Site Is Ready!"
+msgstr ""
+
+#: onboarding/i18n/dashboard.php:90
+msgid ""
+"Your website is being created! Sit back and relax while Divi Quick Sites "
+"generates content and configures your menu, templates, styles and presets."
+msgstr ""
+
+#: onboarding/i18n/result.php:10
+msgid ""
+"Your website is ready to go. Below is a list of pages and templates that "
+"were created. Next, visit your website and jump into the Divi Builder to "
+"edit your content."
+msgstr ""

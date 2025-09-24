@@ -1,0 +1,24 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.box-categories {
+    margin: 1em 0;
+}
+
+.box-tag-label {
+    display: inline-block;
+    margin: 0 8px 8px 0;
+    padding: 8px 16px;
+    border: 2px solid #61c5de;
+    border-radius: 12px;
+    color: #61c5de;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: all 0.2s ease;
+}
+
+.box-tag-label:hover {
+  background-color: #61c5de;
+  color: white;
+}
+</style>
+<!-- end Simple Custom CSS and JS -->
